@@ -19,7 +19,7 @@
     width: 100px;
 }
 .logo{
-    background-image: url(logo.jpg);
+    background-image: url(/photos/logo.jpg);
     background-size: cover;
     height: 50px;
     width: 100px;
@@ -124,7 +124,7 @@ span{
 
 /* hero section  */
 .hero-section{
-    background-image: url(bgimg.jpg);
+    background-image: url(/photos/bgimg.jpg);
     background-size: cover;
     height: 310px;
     display: flex;
